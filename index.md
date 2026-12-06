@@ -26,4 +26,6 @@ You can also email **[{{ site.email }}](mailto:{{ site.email }})**.
 
 **How do I bring in a recipe from a website?** Open the recipe in any browser, tap Share, and choose Peck & Plenty.
 
+**How do I bring in recipes from Dropbox or OneDrive?** Tap Add, then From Dropbox or From OneDrive under Recipe. The first time, sign in to connect it. Then browse to your recipes, tick up to 20 files (PDFs, photos, Word files or text) and tap Bring in. Peck & Plenty only reads the files you pick, and you can disconnect in Settings › Connected storage. You can also use From Files for iCloud Drive and other storage apps.
+
 **Can I move my data to a new phone?** Yes. Sign in to the same iCloud account and it syncs.

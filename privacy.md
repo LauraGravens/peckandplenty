@@ -18,6 +18,17 @@ Household sharing isn't available yet. When it is, a shared kitchen will be stor
 
 Receipts and recipe pages are read **on your device**. Photos are never uploaded to us.
 
+## Connected storage (optional)
+
+You can connect **Dropbox** or **OneDrive** to bring in recipe files. If you do:
+
+- Peck & Plenty sees file and folder names while you browse, and downloads only the files you pick, straight to your device.
+- Your sign-in stays on this device. Access is read-only: the app never changes, moves or deletes anything in your storage.
+- You can disconnect in Settings › Connected storage at any time, or remove access in your Dropbox or Microsoft account settings.
+- Dropbox's or Microsoft's own privacy policy covers your files there.
+
+Nothing from your storage is sent to us.
+
 ## What you can choose to send us
 
 Only if you turn on **Help improve Peck & Plenty** (it is off unless you turn it on):

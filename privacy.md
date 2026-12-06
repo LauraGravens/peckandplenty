@@ -39,7 +39,11 @@ This information goes to the app's developer database in Apple's CloudKit. It is
 
 ## Deleting your data
 
-Delete the app and turn off iCloud for Peck & Plenty in Settings › [your name] › iCloud to remove your data. To remove a problem report you sent, email us.
+To remove your data, first delete Peck & Plenty from every iPhone and iPad you use it on. That removes the copy on each device.
+
+Then remove the copy in your iCloud: on your iPhone, go to Settings › [your name] › iCloud, tap Manage Account Storage (on some versions it's just Storage), tap Peck & Plenty, and choose Delete Data from iCloud. Turning off iCloud for the app only stops syncing; it doesn't delete what's already in your iCloud.
+
+To remove a problem report you sent, email us.
 
 ## Contact
 

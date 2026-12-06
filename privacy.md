@@ -1,0 +1,46 @@
+---
+title: Peck & Plenty — Privacy Policy
+layout: default
+permalink: /privacy/
+---
+
+# Privacy policy
+
+*Last updated: December 6, 2026*
+
+Peck & Plenty is built so that your kitchen stays yours.
+
+## What stays on your device and in your iCloud
+
+Your pantry, recipes, meal plan, grocery list, receipt photos and recipe photos are stored on your device. If iCloud is on, they are also backed up and synced through **your own iCloud account**, which Apple operates. We cannot see this data.
+
+Household sharing isn't available yet. When it is, a shared kitchen will be stored in the iCloud account of the person who started the household and will be visible to the people they invite.
+
+Receipts and recipe pages are read **on your device**. Photos are never uploaded to us.
+
+## What you can choose to send us
+
+Only if you turn on **Help improve Peck & Plenty** (it is off unless you turn it on):
+
+- Anonymous counts of app events, such as how often a receipt scan misses an item.
+- The names of foods you add that aren't in our built-in food list, so we can add them for everyone.
+
+Only when you send a **problem report**:
+
+- What you write, the category you choose, an optional screenshot, the screen you were on, your app version, iOS version and device model.
+- A recipe or receipt only if you tick the box to include it.
+
+This information goes to the app's developer database in Apple's CloudKit. It is not linked to your name or Apple Account by us, and it is used only to fix problems and improve the food list.
+
+## What we never do
+
+- No advertising, no tracking across apps or websites, no selling or sharing data with anyone.
+- No third-party analytics or advertising code in the app.
+
+## Deleting your data
+
+Delete the app and turn off iCloud for Peck & Plenty in Settings › [your name] › iCloud to remove your data. To remove a problem report you sent, email us.
+
+## Contact
+
+**[{{ site.email }}](mailto:{{ site.email }})**

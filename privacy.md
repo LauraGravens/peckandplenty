@@ -6,13 +6,15 @@ permalink: /privacy/
 
 # Privacy policy
 
-*Last updated: December 6, 2026*
+*Last updated: December 7, 2026*
 
 Peck & Plenty is built so that your kitchen stays yours.
 
 ## What stays on your device and in your iCloud
 
-Your pantry, recipes, meal plan, grocery list, receipt photos and recipe photos are stored on your device. If iCloud is on, they are also backed up and synced through **your own iCloud account**, which Apple operates. We cannot see this data.
+Your pantry, recipes, meal plan and grocery list are stored on your device, and recipe photos are kept with their recipe. If iCloud is on, they are also backed up and synced through **your own iCloud account**, which Apple operates. We cannot see this data.
+
+Receipt photos are read on your device and are not kept: a receipt photo is thrown away as soon as it has been read, and nothing from it is saved except the foods you choose to add.
 
 Household sharing isn't available yet. When it is, a shared kitchen will be stored in the iCloud account of the person who started the household and will be visible to the people they invite.
 
